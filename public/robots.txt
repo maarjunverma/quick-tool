@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace your-domain.com with your live public domain after deployment
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://quicktool.madsag.in/sitemap.xml
