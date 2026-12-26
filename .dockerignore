@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+.git
+.gitignore
+.env
+.env.*
+*.log
+coverage
+.DS_Store
+bun.lock
+# Exclude internal attached PDFs from the public production image
+public/assets/aistudio
+README.md
+DEPLOYMENT.md
