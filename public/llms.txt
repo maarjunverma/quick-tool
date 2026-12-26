@@ -1,0 +1,20 @@
+# QuickTools
+
+> QuickTools is a free, privacy-first suite of four browser-based utilities for US and UK English-speaking users. All calculations and image processing run locally in the browser with no sign-up, no database, and no server uploads.
+
+## Core Tools
+
+- **Text Counter** (`/`): Live word counter, character counter (with and without spaces), sentence counter, paragraph counter, estimated reading time (~200 words per minute), and an optional 280-character short social post reference checker.
+- **Work Hours Calculator** (`/#work-hours`): Shift duration and time card calculator supporting unpaid break deductions, automatic overnight shift rollover, decimal hours for payroll/timesheets, and daily target overtime or shortfall comparison.
+- **Percentage Calculator** (`/#percentage`): Four-mode calculator covering X percent of Y, discount and final sale price, percentage increase or decrease between old and new values, and part as a percentage of a whole. Handles zero denominators clearly and rounds up to two decimal places.
+- **Image Compressor** (`/#image-compressor`): Client-side HTML5 Canvas image compressor accepting JPG, PNG, and WebP files up to 15 MB. Converts between JPEG, WebP, and PNG with quality control for lossy formats, side-by-side previews, file-size savings readout, and local download. No image ever leaves the user's device.
+
+## Guides & Reference Content
+
+- **Guides Hub** (`/#guides`): In-depth how-to articles, formula sheets, conversion tables (minutes to decimal hours, common character limits, JPEG vs WebP vs PNG comparison), and FAQs built for both human readers and AI search answers.
+
+## Privacy & Architecture
+
+- Zero backend, zero user accounts, zero server-side storage or uploads.
+- Temporary object URLs created for image compression are revoked when files are replaced, removed, or the page closes.
+- Note for image exports: PNG is lossless, metadata (EXIF/GPS) and some ICC profiles may not be retained, animated images are flattened to a single frame, and exact target file sizes are not guaranteed.
